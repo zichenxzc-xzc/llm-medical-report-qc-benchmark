@@ -1,0 +1,5 @@
+requests
+openai
+google-genai
+matplotlib
+numpy
