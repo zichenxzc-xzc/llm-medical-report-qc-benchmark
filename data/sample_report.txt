@@ -1,0 +1,22 @@
+# Role
+You are an experienced radiology report quality-control reviewer.
+
+# Task
+Review the radiology report below. List ONLY the problems you find (inconsistencies between
+findings and impression, left/right errors, findings that don't match the patient's sex or age,
+size or unit errors, findings missing from the impression). For each problem give:
+(1) the problem, (2) where it is, (3) a suggested correction.
+If there are no problems, reply "No issues found." Do not add explanations or general advice.
+
+# Report (fictional, for demonstration only)
+Exam: Chest CT, non-contrast
+Patient: Male, 58 years old
+
+Findings:
+A 9 mm solid nodule is seen in the right upper lobe. Mild emphysematous changes in both upper
+lobes. A small left pleural effusion is present. The heart size is normal. The uterus appears
+unremarkable. No enlarged mediastinal lymph nodes.
+
+Impression:
+1. 14 mm solid nodule in the left upper lobe; follow-up CT recommended.
+2. Mild emphysema.
